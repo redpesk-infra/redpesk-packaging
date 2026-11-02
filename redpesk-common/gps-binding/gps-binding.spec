@@ -17,7 +17,7 @@
 ###########################################################################
 Name:    gps-binding
 Version: 2.0.1
-Release: 18%{?dist}
+Release: 19%{?dist}
 License: APL2.0
 Summary: Gps service set to be used in the redpesk
 URL:     https://github.com/redpesk-common/gps-binding
