@@ -9,18 +9,24 @@ Build-Depends:
  gcc,
  libjson-c-dev,
  libyaml-dev,
- libsystemd-dev (>= 222),
  libcurl4-gnutls-dev
 Standards-Version: 3.8.2
 Homepage: https://github.com/redpesk-core/rp-lib-utils
 
 
 #=======================================================================
+Package: rp-lib-utils-tools
+Section: programs
+Architecture: any
+Depends: ${misc:Depends}, ${shlibs:Depends}
+Description: C utilities for redpesk
+
+#=======================================================================
 Package: librp-utils0
 Section: libs
 Architecture: any
 Depends: ${misc:Depends}, ${shlibs:Depends}
-Description: C utilities for redpesk
+Description: library of C utilities for redpesk
 
 Package: librp-utils-dev
 Section: libs

@@ -1,12 +1,12 @@
-#Archive: afb-libafb-5.7.6.tar.gz
-#Hexsha: 89d6b38ee7a5b96e1ae7f7fb58a0fb33ff7f4fa7
+#Archive: afb-libafb-5.7.6+10+g5c97478.tar.gz
+#Hexsha: 5c97478693817bf39e63fc42d99c69c20d236545
 #---------------------------------------------
 # spec file for package afb-libafb
 #---------------------------------------------
 
 Name:           afb-libafb
-Version:        5.7.6
-Release:        98%{?dist}
+Version:        5.7.6+10+g5c97478
+Release:        99%{?dist}
 License:        GPL-3.0-only
 Summary:        Library of internals of application framework binder
 Group:          Development/Libraries/C and C++

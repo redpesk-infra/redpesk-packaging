@@ -1,8 +1,8 @@
-#Archive: rp-lib-utils-0.4.2.tar.gz
-#Hexsha: a8841ee324752a0b31ae6a3a33e48cadae19a465
+#Archive: rp-lib-utils-0.4.2+11+g6158db4.tar.gz
+#Hexsha: 6158db4a9efa55fbca87071d85af980252e70b96
 Name: rp-lib-utils
-Version: 0.4.2
-Release: 42%{?dist}
+Version: 0.4.2+11+g6158db4
+Release: 43%{?dist}
 Summary: Library of utilities
 
 License: MIT
@@ -35,6 +35,8 @@ This package provides utilities from rp-lib-utils:
 %files -n rp-lib-utils-tools
 %defattr(-,root,root)
 %{_bindir}/yaml2json
+%{_bindir}/data2cstr
+%{_bindir}/info2skel
 
 #--------------------------------------------
 %package -n librp-utils0
@@ -309,6 +311,7 @@ Headers of library of utilities
 %{_includedir}/rp-utils/rp-jsonc-expand.h
 %{_includedir}/rp-utils/rp-jsonc-default-expand.h
 %{_includedir}/rp-utils/rp-jsonc-path.h
+%{_includedir}/rp-utils/rp-jsonc-iter.h
 %{_includedir}/rp-utils/rp-jsonc.h
 
 #--------------------------------------------
