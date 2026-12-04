@@ -1,8 +1,8 @@
-#Archive: rp-lib-utils-0.4.2+11+g6158db4.tar.gz
-#Hexsha: 6158db4a9efa55fbca87071d85af980252e70b96
+#Archive: rp-lib-utils-0.4.2+20+gabadbe2.tar.gz
+#Hexsha: abadbe2d51eacba8e5046922f446bd9b43dc436a
 Name: rp-lib-utils
-Version: 0.4.2+11+g6158db4
-Release: 43%{?dist}
+Version: 0.4.2+20+gabadbe2
+Release: 44%{?dist}
 Summary: Library of utilities
 
 License: MIT
